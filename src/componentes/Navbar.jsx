@@ -42,7 +42,7 @@ function Navbar(){
   
       <div className="nav-sep" aria-hidden="true"></div>
 
-      <a href="../pages/selecion_de_login.html" class="nav-btn nav-outline">
+      <a href="../pages/selecion_de_login.html" className="nav-btn nav-outline">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"
             strokeLinecap="round">
           <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
